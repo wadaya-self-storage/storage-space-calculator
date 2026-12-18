@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "wadaya-moving-kit"
-version = "0.1.0"
+version = "0.1.1"
 description = "Volumes and CSV inventories for the contents of a storage unit, by Wadaya Self Storage in Bahrain"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -22,6 +22,7 @@ dependencies = []
 
 [project.urls]
 Homepage = "https://www.wadayaselfstorage.com/"
+"Arabic Homepage" = "https://www.wadayaselfstorage.com/ar"
 
 [project.scripts]
 wadaya-moving-kit = "wadaya_moving_kit.cli:main"

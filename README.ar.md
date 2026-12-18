@@ -41,7 +41,7 @@
 ثبّت ملف wheel الذي نزّلته، أو ثبّت المشروع من مجلده. لا يضيف wheel أي اعتماديات.
 
 ```bash
-python3 -m pip install ./wadaya_moving_kit-0.1.0-py3-none-any.whl
+python3 -m pip install ./wadaya_moving_kit-0.1.1-py3-none-any.whl
 wadaya-moving-kit volume 60 40 40 --quantity 4
 wadaya-moving-kit summary examples/example-inventory.csv
 wadaya-moving-kit summary examples/example-inventory.csv --json

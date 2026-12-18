@@ -41,7 +41,7 @@ For business stock, measure what you expect to hold at the busiest time of year,
 Install a downloaded wheel, or install from the project folder. The wheel brings no dependencies.
 
 ```bash
-python3 -m pip install ./wadaya_moving_kit-0.1.0-py3-none-any.whl
+python3 -m pip install ./wadaya_moving_kit-0.1.1-py3-none-any.whl
 wadaya-moving-kit volume 60 40 40 --quantity 4
 wadaya-moving-kit summary examples/example-inventory.csv
 wadaya-moving-kit summary examples/example-inventory.csv --json
